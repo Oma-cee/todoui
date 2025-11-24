@@ -1,118 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Tasks - Todo App</title>
-    <link rel="stylesheet" href="./style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
     <div class="container">
-        <!-- Header -->
-        <header class="header">
-            <div class="header-content">
-                <h1 class="title">My Tasks</h1>
-                <p class="subtitle">Stay organized and track your daily tasks</p>
-            </div>
-        </header>
+      <!-- Header -->
+      <header class="header">
+        <div class="header-content">
+          <h1 class="title">My Tasks</h1>
+          <p class="subtitle">Stay organized and track your daily tasks</p>
+        </div>
+      </header>
 
-        <!-- Main Content -->
-        <main class="main">
-            <!-- Add New Task Section -->
-            <section class="add-task-section">
-                <input 
-                    type="text" 
-                    class="task-input" 
-                    placeholder="Add a new task..." 
-                    aria-label="Add new task"
+      <!-- Main Content -->
+      <main class="main">
+        <!-- Add New Task Section -->
+        <section class="add-task-section">
+          <input
+            type="text"
+            class="task-input"
+            placeholder="Add a new task..."
+            aria-label="Add new task"
+          />
+          <button class="add-btn" aria-label="Add task button">Add</button>
+        </section>
+
+        <!-- Task Stats -->
+        <div class="task-stats">
+          <div class="stat">
+            <span class="stat-label">Total Tasks</span>
+            <span class="stat-value">6</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Completed</span>
+            <span class="stat-value completed-value">3</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Remaining</span>
+            <span class="stat-value remaining-value">3</span>
+          </div>
+        </div>
+
+        <!-- Tasks List -->
+        <section class="tasks-section">
+          <h2 class="section-title">Today's Tasks</h2>
+
+          <div class="tasks-list">
+            <!-- Completed Task -->
+            <div class="task-item completed">
+              <input
+                type="checkbox"
+                class="task-checkbox"
+                checked
+                id="task-1"
+              />
+              <label for="task-1" class="task-label">
+                <span class="task-text">Complete project presentation</span>
+              </label>
+              <button class="delete-btn" aria-label="Delete task">✕</button>
+            </div>
+
+            <!-- Active Task -->
+            <div class="task-item">
+              <input type="checkbox" class="task-checkbox" id="task-2" />
+              <label for="task-2" class="task-label">
+                <span class="task-text">Review team feedback</span>
+              </label>
+              <button class="delete-btn" aria-label="Delete task">✕</button>
+            </div>
+
+            <!-- Completed Task -->
+            <div class="task-item completed">
+              <input
+                type="checkbox"
+                class="task-checkbox"
+                checked
+                id="task-3"
+              />
+              <label for="task-3" class="task-label">
+                <span class="task-text"
+                  >Schedule meeting with stakeholders</span
                 >
-                <button class="add-btn" aria-label="Add task button">Add</button>
-            </section>
-
-            <!-- Task Stats -->
-            <div class="task-stats">
-                <div class="stat">
-                    <span class="stat-label">Total Tasks</span>
-                    <span class="stat-value">6</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-label">Completed</span>
-                    <span class="stat-value completed-value">3</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-label">Remaining</span>
-                    <span class="stat-value remaining-value">3</span>
-                </div>
+              </label>
+              <button class="delete-btn" aria-label="Delete task">✕</button>
             </div>
 
-            <!-- Tasks List -->
-            <section class="tasks-section">
-                <h2 class="section-title">Today's Tasks</h2>
-                
-                <div class="tasks-list">
-                    <!-- Completed Task -->
-                    <div class="task-item completed">
-                        <input type="checkbox" class="task-checkbox" checked id="task-1">
-                        <label for="task-1" class="task-label">
-                            <span class="task-text">Complete project presentation</span>
-                        </label>
-                        <button class="delete-btn" aria-label="Delete task">✕</button>
-                    </div>
+            <!-- Active Task -->
+            <div class="task-item">
+              <input type="checkbox" class="task-checkbox" id="task-4" />
+              <label for="task-4" class="task-label">
+                <span class="task-text">Update documentation</span>
+              </label>
+              <button class="delete-btn" aria-label="Delete task">✕</button>
+            </div>
 
-                    <!-- Active Task -->
-                    <div class="task-item">
-                        <input type="checkbox" class="task-checkbox" id="task-2">
-                        <label for="task-2" class="task-label">
-                            <span class="task-text">Review team feedback</span>
-                        </label>
-                        <button class="delete-btn" aria-label="Delete task">✕</button>
-                    </div>
+            <!-- Active Task -->
+            <div class="task-item">
+              <input type="checkbox" class="task-checkbox" id="task-5" />
+              <label for="task-5" class="task-label">
+                <span class="task-text">Prepare budget report</span>
+              </label>
+              <button class="delete-btn" aria-label="Delete task">✕</button>
+            </div>
 
-                    <!-- Completed Task -->
-                    <div class="task-item completed">
-                        <input type="checkbox" class="task-checkbox" checked id="task-3">
-                        <label for="task-3" class="task-label">
-                            <span class="task-text">Schedule meeting with stakeholders</span>
-                        </label>
-                        <button class="delete-btn" aria-label="Delete task">✕</button>
-                    </div>
+            <!-- Completed Task -->
+            <div class="task-item completed">
+              <input
+                type="checkbox"
+                class="task-checkbox"
+                checked
+                id="task-6"
+              />
+              <label for="task-6" class="task-label">
+                <span class="task-text">Send weekly summary email</span>
+              </label>
+              <button class="delete-btn" aria-label="Delete task">✕</button>
+            </div>
+          </div>
+        </section>
 
-                    <!-- Active Task -->
-                    <div class="task-item">
-                        <input type="checkbox" class="task-checkbox" id="task-4">
-                        <label for="task-4" class="task-label">
-                            <span class="task-text">Update documentation</span>
-                        </label>
-                        <button class="delete-btn" aria-label="Delete task">✕</button>
-                    </div>
-
-                    <!-- Active Task -->
-                    <div class="task-item">
-                        <input type="checkbox" class="task-checkbox" id="task-5">
-                        <label for="task-5" class="task-label">
-                            <span class="task-text">Prepare budget report</span>
-                        </label>
-                        <button class="delete-btn" aria-label="Delete task">✕</button>
-                    </div>
-
-                    <!-- Completed Task -->
-                    <div class="task-item completed">
-                        <input type="checkbox" class="task-checkbox" checked id="task-6">
-                        <label for="task-6" class="task-label">
-                            <span class="task-text">Send weekly summary email</span>
-                        </label>
-                        <button class="delete-btn" aria-label="Delete task">✕</button>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Empty State (hidden initially) -->
-            <section class="empty-state" style="display: none;">
-                <div class="empty-icon">✓</div>
-                <h3 class="empty-title">No tasks yet</h3>
-                <p class="empty-text">All set! Add a new task to get started.</p>
-            </section>
-        </main>
+        <!-- Empty State (hidden initially) -->
+        <section class="empty-state" style="display: none">
+          <div class="empty-icon">✓</div>
+          <h3 class="empty-title">No tasks yet</h3>
+          <p class="empty-text">All set! Add a new task to get started.</p>
+        </section>
+      </main>
     </div>
-</body>
+  </body>
 </html>
